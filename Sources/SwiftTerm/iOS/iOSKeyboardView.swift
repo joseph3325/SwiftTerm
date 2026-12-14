@@ -123,7 +123,7 @@ class KeyboardView: UIView {
                 case "&": makeButton ("&", #selector (amp))
                 case "i": makeButton ("ins", #selector (insert), isNormal: false)
                 case "h": makeButton ("home", #selector (home), isNormal: false)
-                case "p": makeButton ("pgup", #selector (pageDown), isNormal: false)
+                case "p": makeButton ("pgup", #selector (pageUp), isNormal: false)
                 case "+": makeButton ("+", #selector(plus))
                 case "-": makeButton ("-", #selector(minus))
                 case "*": makeButton ("*", #selector(star))
